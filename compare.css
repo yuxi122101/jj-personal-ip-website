@@ -1,0 +1,84 @@
+:root {
+  color-scheme: dark;
+  font: 14px/1.4 "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #f6f6f6;
+  background: #101010;
+}
+* { box-sizing: border-box }
+body {
+  margin: 0;
+  height: 100vh;
+  height: 100dvh;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  overflow: hidden;
+}
+header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 8px clamp(12px, 2vw, 40px);
+  background: #161616;
+  border-bottom: 1px solid #333;
+}
+a {
+  justify-self: start;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 42px;
+  color: inherit;
+  letter-spacing: .04em;
+  text-decoration: none;
+}
+a:last-child { justify-self: end }
+a b { font-size: 16px }
+a .open { margin-left: 4px; font-size: 12px; color: #bcbcbc }
+a span:last-child { margin-left: -7px; color: #bcbcbc; font-size: 16px }
+a:hover .open, a:hover span:last-child { color: white; text-decoration: underline }
+.switch {
+  display: flex;
+  padding: 3px;
+  background: #2b2b2b;
+  border-radius: 100px;
+}
+button {
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  border-radius: 100px;
+  padding: 0 18px;
+  height: 34px;
+  background: transparent;
+  color: #dbdbdb;
+}
+button:hover { background: #444 }
+button[aria-pressed="true"] { background: white; color: #121212 }
+:focus-visible { outline: 2px solid white; outline-offset: 3px }
+main { position: relative; min-height: 0 }
+main > div { position: absolute; inset: 0; overflow: hidden; background: #000 }
+main > div[inert] { visibility: hidden }
+iframe {
+  display: block;
+  border: none;
+  width: 100%;
+  height: 100%;
+}
+@media (max-width: 860px) {
+  header { padding-block: 5px }
+  a { gap: 6px; font-size: 12px }
+  a span:last-child { margin-left: -2px }
+  .open { display: none }
+  button { height: 38px; min-width: 46px; padding-inline: 12px }
+}
+@media (max-width: 400px) {
+  header { padding-inline: 8px }
+  a { gap: 4px; font-size: 11px; letter-spacing: 0 }
+  a b, a span:last-child { font-size: 14px }
+  button { min-width: 44px }
+}
+@media (max-width: 335px) {
+  a span:first-of-type { display: none }
+  a .open { display: inline; margin-left: 0 }
+}

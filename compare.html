@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#161616">
+  <title>JJ 徐雪娇 · A / B 版本对比</title>
+  <link rel="icon" href="assets/jj.svg">
+  <link rel="stylesheet" href="compare.css">
+  <script defer src="compare.js"></script>
+</head>
+<body>
+  <header>
+    <a href="./index.html#home" target="_blank" rel="noopener" aria-label="在新标签页打开 A 版，电影感履历">
+      <b>A</b><span>电影感履历</span><span class="open">打开</span><span aria-hidden="true">↗</span>
+    </a>
+    <div class="switch" role="group" aria-label="切换版本">
+      <button type="button" data-view="a" aria-label="单看 A 版，电影感履历">A</button>
+      <button type="button" data-view="b" aria-label="单看 B 版，沉浸式影像墙">B</button>
+    </div>
+    <a href="./b.html" target="_blank" rel="noopener" aria-label="在新标签页打开 B 版，沉浸式影像墙">
+      <b>B</b><span>沉浸式影像墙</span><span class="open">打开</span><span aria-hidden="true">↗</span>
+    </a>
+  </header>
+  <main aria-label="网站预览">
+    <div id="a" inert>
+      <iframe title="A 版 · 电影感履历" src="./index.html#home" allowfullscreen></iframe>
+    </div>
+    <div id="b">
+      <iframe title="B 版 · 沉浸式影像墙" src="./b.html" allowfullscreen></iframe>
+    </div>
+  </main>
+</body>
+</html>

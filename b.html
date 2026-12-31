@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#100f0f">
+  <title>JJ 徐雪娇 · 沉浸式影像墙</title>
+  <meta name="description" content="创科人力 Founder &amp; CEO 徐雪娇的个人影像档案。连接海外企业与中国远程人才。">
+  <link rel="icon" href="assets/jj.svg">
+  <link rel="stylesheet" href="b.css">
+  <link rel="preload" as="image" href="assets/photos/business-1.webp">
+  <script src="b.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></symbol>
+    <symbol id="list" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+    <symbol id="filter" viewBox="0 0 24 24"><path d="M2 7h5m5 0h10M2 17h11m5 0h4"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M7 4 20 12 7 20Z" fill="currentColor" stroke-linejoin="round"/></symbol>
+  </svg>
+  <a href="#profile" class="skip">跳至个人简介</a>
+  <header class="mast">
+    <button class="mode" aria-controls="wall" aria-pressed="false">
+      <svg class="icon" aria-hidden="true"><use href="#grid"/></svg><span>总览</span>
+    </button>
+    <a class="brand" aria-label="JJ 徐雪娇，回到首页" href="#home"><img src="assets/jj.svg" alt="" width="62" height="45"></a>
+    <a href="#profile" class="about-link">关于 JJ<svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </header>
+
+  <main id="home">
+    <div class="opening">
+      <p class="role"><span lang="en">Founder &amp; CEO</span><i></i>创科人力</p>
+      <h1><span lang="en">JJ</span> 徐雪娇</h1>
+      <p class="mission">连接海外企业与中国远程人才</p>
+    </div>
+    <div class="focus-label" aria-hidden="true"><div></div></div>
+    <div class="wall" id="wall" role="group" aria-label="JJ 的照片与视频">
+      <section id="profile" tabindex="-1" aria-labelledby="bio-name">
+        <div class="portrait"><img src="assets/photos/business-3.webp" alt="徐雪娇，商务合影局部" loading="lazy"></div>
+        <div class="bio">
+          <h2 id="bio-name">关于 JJ</h2>
+          <p>创科人力 Founder &amp; CEO，一位具有国际视野的连续创业者，致力于连接海外企业与中国远程人才，探索跨境人才配置与全球商业合作的新可能。</p>
+          <ul class="credits">
+            <li>SBS中文频道受访创业者</li>
+            <li>2026 澳中杰出新锐商业领袖 TOP 30</li>
+          </ul>
+          <button class="story-link"><svg class="icon" aria-hidden="true"><use href="#play"/></svg>JJ的逆袭之路 <time datetime="PT11M30S">11:30</time></button>
+        </div>
+      </section>
+    </div>
+    <noscript>请启用 JavaScript 浏览影像墙，或<a href="index.html">查看个人履历</a>。</noscript>
+    <section class="results" hidden aria-label="筛选结果">
+      <h2></h2><button class="reset">显示全部<svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    </section>
+  </main>
+
+  <footer>
+    <p>JJ 徐雪娇</p>
+    <a class="back" href="#home">返回顶部 <svg class="icon up" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+  <div class="rail">
+    <a href="#profile" class="explore"><svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg>向下探索</a>
+    <div class="dock" role="group" aria-label="影像导航">
+      <button aria-haspopup="dialog" aria-controls="chapters"><svg class="icon" aria-hidden="true"><use href="#list"/></svg>目录</button>
+      <button aria-haspopup="dialog" aria-controls="filters"><svg class="icon" aria-hidden="true"><use href="#filter"/></svg>筛选</button>
+    </div>
+    <p class="count" aria-live="polite"></p>
+  </div>
+
+  <dialog id="chapters" aria-labelledby="catalog-title">
+    <div class="catalog">
+      <div class="catalog-cover" aria-hidden="true">
+        <img class="catalog-portrait" loading="lazy" src="assets/photos/business-3.webp" alt="">
+        <img class="catalog-sign" src="assets/jj.svg" alt="">
+      </div>
+      <nav aria-label="目录">
+        <div class="catalog-head">
+          <h2 id="catalog-title">影像目录</h2>
+          <span lang="en" aria-hidden="true">INDEX</span>
+          <button class="dismiss" aria-label="关闭目录" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+        </div>
+        <div class="catalog-entries"></div>
+        <div class="catalog-links">
+          <a href="#home">首页<svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a href="#profile">关于 JJ<svg class="icon diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </nav>
+    </div>
+  </dialog>
+
+  <dialog id="filters" aria-labelledby="filter-heading">
+    <button class="dismiss" aria-label="关闭筛选" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    <h2 id="filter-heading">筛选影像</h2>
+    <div class="options" role="group" aria-label="影像类型"></div>
+    <div class="topics" role="group" aria-label="主题"></div>
+  </dialog>
+
+  <dialog id="viewer" aria-labelledby="frame-title">
+    <button class="dismiss" aria-label="关闭影像" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    <div class="place"><span></span><span></span></div>
+    <figure>
+      <div class="screen"></div>
+      <figcaption aria-live="polite" aria-atomic="true"><h2 id="frame-title"></h2><p></p></figcaption>
+    </figure>
+    <button class="prev" aria-label="上一项"><svg class="icon left" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <button class="next" aria-label="下一项"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+  </dialog>
+</body>
+</html>
